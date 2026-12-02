@@ -96,7 +96,8 @@ export default function App() {
               <div className="inline-flex items-center space-x-2 bg-[#0C1D4A]/5 border border-[#0C1D4A]/15 px-3.5 py-1.5 rounded-full shadow-sm max-w-full">
                 <span className="w-2 h-2 rounded-full bg-[#D98A10] animate-pulse shrink-0"></span>
                 <span className="text-[11px] sm:text-xs font-bold tracking-wider text-[#0C1D4A] uppercase font-sans text-center">
-                  India Entry Solutions &amp; Industrial Troubleshooting
+                    India Market Entry &amp; MSME Industrial Troubleshooting
+
                 </span>
               </div>
 
