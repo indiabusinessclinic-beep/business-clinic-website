@@ -15,12 +15,12 @@ import { Cpu, Laptop, Shield, ShieldCheck, Building2, Globe } from "lucide-react
 import BtsLandingHero from "@/components/sections/BtsLandingHero";
 
 export const metadata: Metadata = {
+  title: "India Market Entry, Defence Advisory & MSME Troubleshooting | IBC",
+  description: "End-to-end strategic advisory for global enterprises entering India, defence & aerospace offset compliance, and operational troubleshooting for domestic MSMEs.",
   alternates: {
     canonical: "/",
   },
 };
-
-export default function Home() {
 
   const whoWeServe = [
     { name: "Global Companies", icon: Globe, detail: "Market Entry & Expansion" },
