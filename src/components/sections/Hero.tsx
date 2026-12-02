@@ -96,7 +96,7 @@ export default function App() {
               <div className="inline-flex items-center space-x-2 bg-[#0C1D4A]/5 border border-[#0C1D4A]/15 px-3.5 py-1.5 rounded-full shadow-sm max-w-full">
                 <span className="w-2 h-2 rounded-full bg-[#D98A10] animate-pulse shrink-0"></span>
                 <span className="text-[11px] sm:text-xs font-bold tracking-wider text-[#0C1D4A] uppercase font-sans text-center">
-                    India Market Entry &amp; MSME Industrial Troubleshooting
+                  India Market Entry &amp; MSME Industrial Troubleshooting
 
                 </span>
               </div>
@@ -106,11 +106,12 @@ export default function App() {
                 Preserved intentionally so it can be restored if the client
                 rejects the new hero design.
                 ============================================================
-                <h1 className="text-4xl sm:text-5xl lg:text-6xl font-serif font-bold text-[#0C1D4A] leading-[1.12]">
-                  Industrial Expertise <br />
-                  <span className="text-[#0C1D4A]">Strategic Guidance</span> <br />
-                  <span className="text-[#D98A10]">Seamless Growth</span>
+                <h1 className="text-4xl sm:text-5xl lg:text-6xl font-serif font-bold text-[#0C1D4A]">
+                  India Market Entry <br />
+                  <span className="text-[#0C1D4A]">&amp; Industrial Strategy</span> <br />
+                  <span className="text-[#D98A10]">MSME Troubleshooting &amp; Scale</span>
                 </h1>
+
                 <div className="w-20 h-1.5 bg-gradient-to-r from-[#D98A10] to-[#E2A128] rounded-full mx-auto lg:mx-0"></div>
                 <p className="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-normal">
                   Empowering Indian MSMEs and Global Companies with execution-focused advisory and end-to-end support for sustainable industrial growth and successful market entry in India.
