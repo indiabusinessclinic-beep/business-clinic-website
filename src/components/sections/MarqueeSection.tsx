@@ -1,8 +1,7 @@
 import React from "react";
 import Link from "next/link";
 
-const ITEMS = [
-  { label: "Bengaluru Tech Summit 2026", href: "/bengaluru-tech-summit-2026", accent: true },
+const ITEMS = [  
   { label: "Industrial Expertise", href: null, accent: false },
   { label: "Strategic Guidance", href: null, accent: false },
   { label: "Seamless Growth", href: null, accent: false },
