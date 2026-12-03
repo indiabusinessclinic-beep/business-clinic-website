@@ -360,18 +360,18 @@ export default function Header() {
                               </span>
                             </div>
                             <div className="flex flex-col space-y-2">
-                              <Link
-                                href="/bengaluru-tech-summit-2026"
-                                prefetch={false}
-                                className="text-slate-700 hover:text-accent font-semibold rounded-lg py-2 px-2.5 text-xs leading-snug hover:bg-slate-50 transition-colors block group/item"
-                              >
-                                <div className="font-bold text-slate-900 group-hover/item:text-accent text-xs">
-                                  Bengaluru Tech Summit 2026
-                                </div>
-                                <div className="text-[11px] text-slate-500 font-normal mt-0.5">
-                                  Strategic Roadmaps &amp; Innovation Pavilion
-                                </div>
-                              </Link>
+                              
+                                
+                                
+                                
+                              
+                                
+                                  
+                                
+                                
+                                  
+                                
+                              
                               <Link
                                 href="/insights/bts-2026-strategy-guide"
                                 prefetch={false}
