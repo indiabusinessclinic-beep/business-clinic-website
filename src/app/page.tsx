@@ -45,7 +45,7 @@ export const metadata: Metadata = {
       <Hero />
       {/* <Hero2 /> */}
 
-      <BtsLandingHero />
+      
 
         <div className="text-center space-y-4 sm:space-y-6 px-3 sm:px-8 lg:px-24 py-6 sm:py-10 bg-[#f5f8fb]">
           <div className="inline-flex items-center space-x-3">
