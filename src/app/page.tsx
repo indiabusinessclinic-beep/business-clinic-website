@@ -30,8 +30,8 @@ export const metadata: Metadata = {
     { name: "Electronics and Semiconductors", icon: Cpu, detail: "High-Tech Manufacturing" },
     { name: "Software & Cyber Security", icon: Laptop, detail: "Secure Tech Systems" },
   ];
-
-  return (
+  export default function Home() {
+    return (
 
 
 
