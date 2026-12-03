@@ -127,7 +127,7 @@ export default function App() {
                   <button onClick={() => handleOpenAssessment('msme-health')}>Company Health Check</button>
                 </div>
                 ============================================================
-              */}
+              
 
               {/* NEW 2x2 CLINICS GRID */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 pt-2 text-left">
