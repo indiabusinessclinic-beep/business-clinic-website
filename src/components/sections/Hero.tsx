@@ -106,6 +106,7 @@ export default function App() {
                 Preserved intentionally so it can be restored if the client
                 rejects the new hero design.
                 ============================================================
+              */}
                 <h1 className="text-4xl sm:text-5xl lg:text-6xl font-serif font-bold text-[#0C1D4A]">
                   India Market Entry <br />
                   <span className="text-[#0C1D4A]">&amp; Industrial Strategy</span> <br />
