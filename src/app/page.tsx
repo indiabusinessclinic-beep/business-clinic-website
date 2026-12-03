@@ -12,7 +12,7 @@ import CaseStudiesGrid from "@/components/sections/CaseStudiesGrid";
 import SolutionsWeOffer from "@/components/sections/SolutionsWeOffer";
 import TestimonialsSection from "@/components/sections/TestimonialsSection";
 import { Cpu, Laptop, Shield, ShieldCheck, Building2, Globe } from "lucide-react";
-import BtsLandingHero from "@/components/sections/BtsLandingHero";
+
 
 export const metadata: Metadata = {
   title: "India Market Entry, Defence Advisory & MSME Troubleshooting | IBC",
