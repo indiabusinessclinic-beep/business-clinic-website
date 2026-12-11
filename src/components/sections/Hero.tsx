@@ -39,6 +39,7 @@ export default function App() {
   const [assessmentStep, setAssessmentStep] = useState(1);
   const [showConsultModal, setShowConsultModal] = useState(false);
   const [assessmentCompleted, setAssessmentCompleted] = useState(false);
+  const [isToolsDropdownOpen, setIsToolsDropdownOpen] = useState(false);
 
   const stats = [
     { value: "35+", label: "Years Experience", icon: Award },
@@ -118,24 +119,66 @@ export default function App() {
                   Empowering Indian MSMEs and Global Companies with execution-focused advisory and end-to-end support for sustainable industrial growth and successful market entry in India.
                 </p>
                 <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setAssessmentType("india-entry");
-                      setShowAssessmentModal(true);
-                    }}
-                    className="bg-gradient-to-r from-[#D98A10] to-[#C47A08] text-white font-bold px-8 py-4 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 active:scale-95 flex items-center gap-2"
-                  >
-                    🛠️ Interactive Tools
-                  </button>
+                                <div className="relative inline-block text-left">
+                <button
+                  type="button"
+                  onClick={() => setIsToolsDropdownOpen(!isToolsDropdownOpen)}
+                  className="bg-gradient-to-r from-[#D98A10] to-[#C47A08] text-white font-bold px-8 py-4 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 active:scale-95 flex items-center gap-2"
+                >
+                  🛠️ Interactive Tools ▼
+                </button>
 
-                  <button
-                    type="button"
-                    onClick={() => setShowConsultModal(true)}
-                    className="flex items-center justify-center space-x-2.5 border-2 border-[#0C1D4A] bg-white text-[#0C1D4A] font-bold px-8 py-4 rounded-xl transition-all duration-300 hover:bg-[#0C1D4A] hover:text-white active:scale-95"
-                  >
-                    📅 Book an Appointment
-                  </button>
+                {/* Dropdown Menu Option Selection */}
+                {isToolsDropdownOpen && (
+                  <div className="absolute left-0 mt-2 w-72 rounded-xl shadow-2xl bg-white border border-gray-100 divide-y divide-gray-100 z-50 ring-1 ring-black ring-opacity-5">
+                    <div className="p-1.5 flex flex-col gap-1 text-left">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setAssessmentType("india-entry");
+                          setAssessmentStep(1);
+                          setAssessmentCompleted(false);
+                          setShowAssessmentModal(true);
+                          setIsToolsDropdownOpen(false);
+                        }}
+                        className="flex items-center gap-3 px-4 py-3 text-sm font-medium text-gray-800 rounded-lg hover:bg-amber-50 hover:text-[#D98A10] transition-colors w-full"
+                      >
+                        <span className="text-lg">📊</span>
+                        <div className="text-left">
+                          <p className="font-bold">India Entry Score Card</p>
+                          <p className="text-xs text-gray-500 font-normal">Evaluate regulatory readiness</p>
+                        </div>
+                      </button>
+
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setAssessmentType("msme-health");
+                          setAssessmentStep(1);
+                          setAssessmentCompleted(false);
+                          setShowAssessmentModal(true);
+                          setIsToolsDropdownOpen(false);
+                        }}
+                        className="flex items-center gap-3 px-4 py-3 text-sm font-medium text-gray-800 rounded-lg hover:bg-amber-50 hover:text-[#D98A10] transition-colors w-full"
+                      >
+                        <span className="text-lg">🏥</span>
+                        <div className="text-left">
+                          <p className="font-bold">Company Health Check</p>
+                          <p className="text-xs text-gray-500 font-normal">Operational & compliance diagnostic</p>
+                        </div>
+                      </button>
+                    </div>
+                  </div>
+                )}
+              </div>
+
+              <button
+                type="button"
+                onClick={() => setShowConsultModal(true)}
+                className="flex items-center justify-center space-x-2.5 border-2 border-[#0C1D4A] bg-white text-[#0C1D4A] font-bold px-8 py-4 rounded-xl transition-all duration-300 hover:bg-[#0C1D4A] hover:text-white active:scale-95"
+              >
+                📅 Book an Appointment
+              </button>
 
                 </div>
                 <div className="pt-4 text-xs flex flex-wrap items-center justify-center lg:justify-start gap-2.5 text-slate-500">
