@@ -118,8 +118,25 @@ export default function App() {
                   Empowering Indian MSMEs and Global Companies with execution-focused advisory and end-to-end support for sustainable industrial growth and successful market entry in India.
                 </p>
                 <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
-                  <a href="#services" className="w-full sm:w-auto inline-flex items-center justify-center space-x-2.5 bg-gradient-to-r from-[#D98A10] to-[#C47A08] text-white font-bold px-8 py-4 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300">...</a>
-                  <button onClick={() => setShowConsultModal(true)} className="w-full sm:w-auto inline-flex items-center justify-center space-x-2.5 border-2 border-[#0C1D4A] bg-white text-[#0C1D4A] font-bold px-8 py-4 rounded-xl transition-all duration-300">...</button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setAssessmentType("india-entry");
+                      setShowAssessmentModal(true);
+                    }}
+                    className="bg-gradient-to-r from-[#D98A10] to-[#C47A08] text-white font-bold px-8 py-4 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 active:scale-95 flex items-center gap-2"
+                  >
+                    🛠️ Interactive Tools
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() => setShowConsultModal(true)}
+                    className="flex items-center justify-center space-x-2.5 border-2 border-[#0C1D4A] bg-white text-[#0C1D4A] font-bold px-8 py-4 rounded-xl transition-all duration-300 hover:bg-[#0C1D4A] hover:text-white active:scale-95"
+                  >
+                    📅 Book an Appointment
+                  </button>
+
                 </div>
                 <div className="pt-4 text-xs flex flex-wrap items-center justify-center lg:justify-start gap-2.5 text-slate-500">
                   <span className="font-semibold text-slate-700 uppercase tracking-wider text-sm flex items-center gap-1.5">Interactive Tools:</span>
